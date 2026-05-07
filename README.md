@@ -36,7 +36,6 @@ git clone <URL_DEL_REPOSITORIO>
 cd api_gateway_example
 ```
 
----
 
 ## 2. Instalar dependencias
 
@@ -50,7 +49,6 @@ npm install
 
 Abrir 3 terminales diferentes.
 
----
 
 ## Terminal 1 — Products Service
 
@@ -58,7 +56,6 @@ Abrir 3 terminales diferentes.
 node products-service.js
 ```
 
----
 
 ## Terminal 2 — Orders Service
 
@@ -66,7 +63,6 @@ node products-service.js
 node orders-service.js
 ```
 
----
 
 ## Terminal 3 — API Gateway
 
@@ -88,7 +84,6 @@ Authorization: mitoken
 
 # Pruebas
 
----
 
 ## 1. Obtener productos
 
@@ -97,15 +92,12 @@ curl -H "Authorization: mitoken" http://localhost:3000/productos
 ```
 
 
----
-
 ## 2. Ver órdenes
 
 ```bash
 curl -H "Authorization: mi-token" http://localhost:3000/ordenes
 ```
 
----
 
 ## 3. Crear orden
 
@@ -116,10 +108,4 @@ curl -X POST http://localhost:3000/ordenes \
 -d '{"usuario":"Stefania","producto":"Jean"}'
 ```
 
----
 
-## 4. Probar acceso sin autenticación
-
-```bash
-curl http://localhost:3000/productos
-```
