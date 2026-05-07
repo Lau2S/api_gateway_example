@@ -95,7 +95,7 @@ curl -H "Authorization: mitoken" http://localhost:3000/productos
 ## 2. Ver órdenes
 
 ```bash
-curl -H "Authorization: mi-token" http://localhost:3000/ordenes
+curl -H "Authorization: mitoken" http://localhost:3000/ordenes
 ```
 
 
@@ -105,7 +105,7 @@ curl -H "Authorization: mi-token" http://localhost:3000/ordenes
 curl -X POST http://localhost:3000/ordenes \
 -H "Authorization: mitoken" \
 -H "Content-Type: application/json" \
--d '{"usuario":"Stefania","producto":"Jean"}'
+-d '{"usuario":"Laura","producto":"Camisa"}'
 ```
 
 
